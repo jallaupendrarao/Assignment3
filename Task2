@@ -1,0 +1,10 @@
+
+from math import *
+user = float(input('Enter a number :'))
+a = math.sqrt(user)
+b = math.log(user)
+c = math.sin(user)
+
+print(f"Square roots : {a}")
+print(f"logarithm : {b}")
+print(f"Sine: {c}")
